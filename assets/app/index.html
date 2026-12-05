@@ -53,9 +53,10 @@
  <button type="reset" class="quiet">恢复默认</button>
 </form></details>
 <details class="input-help"><summary>鼠标与键盘</summary><p>拖动旋转，滚轮缩放。点击照片球或缩略图查看，方向键翻页，Esc 关闭。底部可切换形态、暂停自转和调整画质。</p></details>
-<div class="camera-row"><select id="camera" aria-label="视频输入"><option value="">自动选择摄像头</option></select></div><div id="status" role="status">点击「开启手势」允许电脑摄像头即可隔空互动，也可以直接用鼠标探索。</div><details><summary>手势识别设置 <span id="gesture">等待手势</span></summary><div class="diagnostics"><span id="device">未连接</span><span id="fps">— 次 / 秒</span></div><div class="checks"><label><input id="swap-hands" type="checkbox">交换左右手标签</label></div><label class="threshold-label" for="threshold">捏合灵敏度 <output id="threshold-value">0.28</output></label><input id="threshold" type="range" min="0.15" max="0.5" step="0.01" value="0.28"><span class="subtle">指尖距离 / 掌宽：<span id="ratio">—</span></span><div hidden id="meter"></div><p id="hint" class="subtle">双手均可入画</p></details></div></section>
+<div class="camera-row"><select id="camera" aria-label="视频输入"><option value="">自动选择摄像头</option></select></div><div id="status" role="status">点击「开启手势」允许电脑摄像头即可隔空互动，也可以直接用鼠标探索。</div><details><summary>手势识别设置 <span id="gesture">等待手势</span></summary><div class="diagnostics"><span id="device">未连接</span><span id="fps">— 次 / 秒</span></div><div class="checks"><label><input id="swap-hands" type="checkbox">交换左右手标签</label><label><input id="skeleton" type="checkbox">显示手部骨架</label></div><label class="threshold-label" for="threshold">捏合灵敏度 <output id="threshold-value">0.28</output></label><input id="threshold" type="range" min="0.15" max="0.5" step="0.01" value="0.28"><span class="subtle">指尖距离 / 掌宽：<span id="ratio">—</span></span><div hidden id="meter"></div><p id="hint" class="subtle">双手均可入画</p></details></div></section>
 <aside id="camera-inset" hidden aria-label="摄像头预览">
  <video id="video" muted playsinline></video>
+ <canvas id="overlay" aria-hidden="true"></canvas>
  <button id="hide-camera" type="button" title="隐藏小窗，手势继续运行">隐藏小窗</button>
 </aside>
 <nav class="shape-dock" aria-label="粒子形态"><button data-shape="tree" class="selected"><span>♧</span>圣诞树</button><button data-shape="cloud"><span>✧</span>星光云</button><button data-shape="ring"><span>❋</span>圣诞花环</button><button data-shape="heart"><span>♡</span>爱心</button></nav>

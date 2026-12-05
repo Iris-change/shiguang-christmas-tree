@@ -148,6 +148,7 @@ body:has(#photo-dialog[open]) :is(.topbar,.intro,.control-panel,.shape-dock,.sce
  border:1px solid #bba27388;border-radius:10px;background:#101a14;box-shadow:0 4px 18px #0005;
 }
 #camera-inset video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;transform:scaleX(-1)}
+#camera-inset canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scaleX(-1);pointer-events:none}
 #hide-camera{position:absolute;right:5px;top:5px;padding:4px 7px;font-size:11px;background:#0b1812dc}
 #creator-credit{display:block;margin-top:3px;font-size:11px;letter-spacing:.3px;color:#a6b3a3;opacity:.55;text-wrap:balance}
 html:fullscreen :is(.topbar,.intro,.control-panel,.scene-caption,.shape-dock,footer,#camera-inset,#hand-cursor),
