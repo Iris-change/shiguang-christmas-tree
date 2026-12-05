@@ -1,20 +1,20 @@
 # 拾光圣诞 · 手势粒子树
 
-把合照挂进一棵可以用手势互动的 3D 圣诞树。双手拉开，树上的星光随之散开；左手轻轻一捏，一张照片就会从树上飞到眼前，松手后回到原位。你可以用豆包工作换照片、写礼物标题，也可以把松绿暖金的树换成冰雪星蓝。
+把合照挂进一棵可以用手势互动的 3D 圣诞树。双手拉开，树上的星光随之散开；左手轻轻一捏，一张照片就会从树上飞到眼前，松手后回到原位。你可以让自己的 AI Agent 换照片、写礼物标题，也可以把松绿暖金的树换成冰雪星蓝。
 
-**[下载豆包 Skill（ZIP）](https://github.com/Iris-change/shiguang-christmas-tree/releases/latest/download/shiguang-christmas-tree.zip)** · [查看发布记录](https://github.com/Iris-change/shiguang-christmas-tree/releases)
+**[下载圣诞树 Skill（ZIP）](https://github.com/Iris-change/shiguang-christmas-tree/releases/latest/download/shiguang-christmas-tree.zip)** · [查看发布记录](https://github.com/Iris-change/shiguang-christmas-tree/releases)
 
 ![拾光圣诞默认画面：暖金星光、松绿色粒子树和金色照片球](docs/preview.jpg)
 
-## 在豆包工作里使用
+## 在你的 AI Agent 中使用
 
-1. 在电脑上下载上方的 `shiguang-christmas-tree.zip`。打开豆包工作，在「插件 · 技能 · 软件」里选择上传技能，直接选这个 ZIP。
+1. 下载上方的 `shiguang-christmas-tree.zip`。如果你的 Agent 支持导入 Skill 压缩包，直接导入即可。也可以将 ZIP 解压到 Agent 能访问的文件夹，让它读取其中的 `SKILL.md`。部署到桌面时，Agent 需要能在你的电脑上运行 Python 3。
 2. 在桌面新建一个照片文件夹，放入最多 21 张 JPG、PNG 或 WebP。第一次也可以用默认的 7 颗示例照片球试玩。
-3. 在同一个豆包工作对话里依次发送下面的提示词，把方括号里的内容换成自己的。每做完一步，都可以先看效果再继续。
+3. 在同一个 Agent 对话里依次发送下面的提示词，把方括号里的内容换成自己的。每做完一步，都可以先看效果再继续。
 
 ### ① 部署到桌面
 
-> 豆包，用拾光圣诞技能把这棵手势圣诞树部署到我的桌面，启动后直接在浏览器里打开。再帮我建一个快捷启动文件，下次双击就能打开这棵树。
+> 用拾光圣诞技能把这棵手势圣诞树部署到我的桌面，启动后直接在浏览器里打开。再帮我建一个快捷启动文件，下次双击就能打开这棵树。
 
 ### ② 装进照片，写上标题
 
@@ -24,7 +24,7 @@
 
 > 照片和标题不变，帮我把圣诞树换成冰雪星蓝主题，刷新给我看看效果。
 
-### ④ 让豆包另外制作手机 HTML
+### ④ 另存一份手机可打开的 HTML
 
 > 把刚改好的冰雪星蓝圣诞树另存为「圣诞礼物.html」，保留标题、全部照片和照片球飞出的效果。把照片和运行资源打进同一个文件，发到手机后，即使电脑关机也能打开。手机上优先做好手指拖动旋转、轻点照片球放大这两个动作。
 >
